@@ -1,0 +1,59 @@
+.matching-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  width: 100%;
+}
+
+.matching-card {
+  padding: 12px 8px;
+  border-radius: 12px;
+  background: #f8f8ff;
+  border: 2px solid #eee;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.matching-card:active {
+  transform: scale(0.95);
+}
+
+.matching-card.selected {
+  border-color: var(--blue);
+  background: #EEF0FF;
+  box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.15);
+}
+
+.matching-card.matched {
+  border-color: var(--success);
+  background: #E8F8E8;
+  opacity: 0.7;
+}
+
+.matching-card.wrong {
+  animation: shake 0.3s;
+  border-color: var(--red);
+  background: #FFE8E8;
+}
+
+.matching-card.matching-anim {
+  animation: pop 0.3s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}

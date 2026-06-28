@@ -1,0 +1,77 @@
+.flashcard-inner {
+  min-height: 240px;
+  cursor: pointer;
+  position: relative;
+}
+
+.flashcard-face, .flashcard-back {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.hint {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--text-light);
+}
+
+.big-word-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.big-word {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.big-word.zh {
+  font-size: 1.4rem;
+  color: var(--primary);
+}
+
+.tap-hint {
+  font-size: 0.78rem;
+  color: var(--text-light);
+  margin-top: 8px;
+}
+
+.flash-nav {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+}
+
+.btn-prev, .btn-shuffle, .btn-next {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 99px;
+  border: 2px solid var(--border);
+  background: var(--bg-card);
+  color: var(--text);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.btn-next {
+  background: linear-gradient(135deg, var(--secondary), var(--blue));
+  color: white;
+  border: none;
+}
+
+.btn-shuffle {
+  flex: 0.7;
+  background: #f8f8ff;
+  border-color: #e8e8f0;
+}
+
+.btn-next[disabled], .btn-prev[disabled] {
+  opacity: 0.4;
+}
